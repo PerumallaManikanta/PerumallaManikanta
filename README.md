@@ -155,7 +155,17 @@ Completed in 2020
 - Developing dashboards that answer practical business questions
 - Improving the communication of findings and recommendations
 
-## 9. GitHub Activity & Statistics
+## 9. Contact Information
+
+I am open to opportunities, collaborations and discussions related to Data Analytics and Business Intelligence.
+
+- **Email:** [perumallaamanikanta@gmail.com](mailto:perumallaamanikanta@gmail.com)
+- **LinkedIn:** [linkedin.com/in/manikantaa1999](https://www.linkedin.com/in/manikantaa1999)
+- **GitHub:** [github.com/PerumallaManikanta](https://github.com/PerumallaManikanta)
+- **Location:** Hyderabad, Telangana, India
+- **Phone:** +91 95530 69244
+
+## 10. GitHub Activity & Statistics
 
 <div align="center">
 
@@ -169,15 +179,6 @@ Completed in 2020
 </div>
 
 <sub>GitHub charts are supplied by external services and may take time to load. Language statistics reflect code detected in public repositories; they are not a measure of proficiency.</sub>
-
-## 10. Contact
-
-I am interested in **Data Analyst and Business Intelligence opportunities** where I can apply my analytical skills, contribute to reporting and problem-solving, and continue growing as a data professional.
-
-- **LinkedIn:** [linkedin.com/in/manikantaa1999](https://www.linkedin.com/in/manikantaa1999)
-- **Email:** [perumallaamanikanta@gmail.com](mailto:perumallaamanikanta@gmail.com)
-- **GitHub:** [github.com/PerumallaManikanta](https://github.com/PerumallaManikanta)
-- **Location:** Hyderabad, Telangana, India
 
 ---
 
