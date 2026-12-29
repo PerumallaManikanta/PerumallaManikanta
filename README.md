@@ -93,7 +93,7 @@ A retail analytics case study based on a business scenario where sales remain st
 
 **Business objective:** Help stakeholders investigate declining profitability, compare business performance and identify areas that may require operational improvement.
 
-**Project repository:** [Explore my GitHub repositories](https://github.com/PerumallaManikanta/Mini-Project.git)
+**Project repository:** [Retail Sales Performance Analysis](https://github.com/PerumallaManikanta/Mini-Project.git)
 
 ### Project 4 — Marketing Campaign Performance Insights
 
@@ -112,7 +112,7 @@ A marketing analytics project focused on evaluating campaign effectiveness, anal
 
 **Business objective:** Help stakeholders evaluate marketing campaign effectiveness, identify high-performing channels and customer segments, understand factors influencing ROI and conversion rates, and make data-driven decisions to improve future marketing strategies.
 
-**Project repository:** [Explore my GitHub repositories](https://github.com/PerumallaManikanta/Marketing-Campaign-Performance-Insights.git)
+**Project repository:** [Marketing Campaign Performance Insights](https://github.com/PerumallaManikanta/Marketing-Campaign-Performance-Insights.git)
 
 ## 5. Professional Experience
 
