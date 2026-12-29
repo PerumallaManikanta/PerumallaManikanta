@@ -138,8 +138,8 @@ Completed in 2020
 
 ## 7. Certifications & Job Simulations
 
-| Programme / credential | Organisation | Details |
-|---|---|---|
+| Programme / credential | Organization | Details | Certification date |
+|---|---|---|---|
 | AI-Driven Data Analytics | Entri Elevate | Data analytics training / certification | December 2026
 | Data Visualization: Empowering Business with Effective Insights | Tata · Forage | Job simulation completed | November 2026
 | Generative AI job simulation | Tata · Forage | Job simulation | November 2026 
