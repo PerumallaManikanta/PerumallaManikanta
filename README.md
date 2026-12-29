@@ -75,27 +75,9 @@ An analytics project focused on understanding supply chain and logistics operati
 
 **Business objective:** Improve visibility into logistics costs, delivery performance, complaints and warehouse operations, helping stakeholders identify areas for further investigation.
 
-**Project repository:** [Supply Chain & Logistics Analytics](https://github.com/PerumallaManikanta/Mini-Project)
+**Project repository:** [Supply Chain & Logistics Analytics](https://github.com/PerumallaManikanta/Supply-chain-Logistics-Analytics.git)
 
-### Project 2 — Netflix Content Analysis
-
-**Tools:** Microsoft Excel, Power Query, Power BI
-
-Analysed a Netflix catalogue dataset to understand the distribution of movies and TV shows and explore patterns across release years, countries, genres and ratings.
-
-**Key analysis areas**
-- Movies versus TV shows
-- Content distribution by country
-- Release-year trends
-- Genre and rating distribution
-- Data cleaning and preparation
-- PivotTable analysis and dashboard reporting
-
-**Business objective:** Understand the composition of the Netflix catalogue and identify patterns across content type, release year, country and rating.
-
-**Project repository:** [Explore my GitHub repositories](https://github.com/PerumallaManikanta)
-
-### Project 3 — Retail Sales Performance Analysis
+### Project 2 — Retail Sales Performance Analysis
 
 **Tools:** Power BI
 
@@ -111,7 +93,26 @@ A retail analytics case study based on a business scenario where sales remain st
 
 **Business objective:** Help stakeholders investigate declining profitability, compare business performance and identify areas that may require operational improvement.
 
-**Project repository:** [Explore my GitHub repositories](https://github.com/PerumallaManikanta)
+**Project repository:** [Explore my GitHub repositories](https://github.com/PerumallaManikanta/Mini-Project.git)
+
+### Project 4 — Marketing Campaign Performance Insights
+
+**Tools:** Python, Pandas, Matplotlib, Seaborn
+
+A marketing analytics project focused on evaluating campaign effectiveness, analysing customer engagement, and comparing marketing performance across different channels, campaign types, companies, and customer segments.
+
+**Key analysis areas**
+- Campaign ROI and acquisition cost analysis
+- Conversion rate comparison across marketing channels
+- Customer segmentation and target audience analysis
+- Engagement score and campaign performance
+- Channel-wise ROI and engagement analysis
+- Time-based conversion and engagement trends
+- Geographical campaign performance analysis
+
+**Business objective:** Help stakeholders evaluate marketing campaign effectiveness, identify high-performing channels and customer segments, understand factors influencing ROI and conversion rates, and make data-driven decisions to improve future marketing strategies.
+
+**Project repository:** [Explore my GitHub repositories](https://github.com/PerumallaManikanta/Marketing-Campaign-Performance-Insights.git)
 
 ## 5. Professional Experience
 
@@ -139,10 +140,10 @@ Completed in 2020
 
 | Programme / credential | Organisation | Details |
 |---|---|---|
-| AI-Driven Data Analytics | Entri Elevate | Data analytics training / certification |
-| Data Visualisation: Empowering Business with Effective Insights | Tata · Forage | Job simulation completed |
-| Generative AI job simulation | Tata · Forage | Job simulation |
-| Data Analytics Job Simulation | Deloitte · Forage | Job simulation |
+| AI-Driven Data Analytics | Entri Elevate | Data analytics training / certification | December 2026
+| Data Visualization: Empowering Business with Effective Insights | Tata · Forage | Job simulation completed | November 2026
+| Generative AI job simulation | Tata · Forage | Job simulation | November 2026 
+| Data Analytics Job Simulation | Deloitte · Forage | Job simulation | December 2026
 
 *Certificate issue dates and verification URLs are not included because they have not been confirmed here. Add the exact certificate title and credential link when available.*
 
