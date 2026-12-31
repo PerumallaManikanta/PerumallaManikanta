@@ -4,8 +4,11 @@
 
 ### Turning Data into Decisions
 
+<a href="https://perumallamanikanta.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-087E70?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+</a>
 <a href="https://github.com/PerumallaManikanta">
-  <img src="https://img.shields.io/badge/GitHub-Portfolio-172B4D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-172B4D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/manikantaa1999">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -160,6 +163,7 @@ Completed in 2020
 
 I am open to opportunities, collaborations and discussions related to Data Analytics and Business Intelligence.
 
+- **Portfolio:** [perumallamanikanta.github.io](https://perumallamanikanta.github.io/)
 - **Email:** [perumallaamanikanta@gmail.com](mailto:perumallaamanikanta@gmail.com)
 - **LinkedIn:** [linkedin.com/in/manikantaa1999](https://www.linkedin.com/in/manikantaa1999)
 - **GitHub:** [github.com/PerumallaManikanta](https://github.com/PerumallaManikanta)
